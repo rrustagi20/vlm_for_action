@@ -1,0 +1,1 @@
+export GOOGLE_API_KEY="AIzaSyAYIi2d5V9gNc9S4Su-prZ1hAGbjwC18AM"

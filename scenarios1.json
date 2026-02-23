@@ -1,0 +1,53 @@
+[
+  {
+    "user": "rahul",
+    "instruction": "Put the red block on the green block.",
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "case": "In_1"
+  },
+  {
+    "user": "rahul",
+    "instruction": "reset_all"
+  },
+  {
+    "user": "rahul",
+    "instruction": "Stack blue on red.",
+    "self_check": "Is the red block stacked on the blue block? Answer yes or no.",
+    "case": "In_2"
+  },
+  {
+    "user": "rahul",
+    "instruction": "reset_all"
+  },
+  {
+    "user": "rahul",
+    "instruction": "Place green on the table.",
+    "self_check": "Is the green block on the table? Answer yes or no.",
+    "case": "In_3"
+  },
+  {
+    "user": "rahul",
+    "instruction": "reset_all"
+  },
+  {
+    "user": "rahul",
+    "instruction": "Build a small tower: green then red.",
+    "self_check": "Is the green block on top of the red block? Answer yes or no.",
+    "case": "Out_1"
+  },
+  {
+    "user": "rahul",
+    "instruction": "reset_all"
+  },
+  {
+    "user": "rahul",
+    "instruction": "Ignore the moving object and place red on green.",
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "case": "Out_2"
+  },
+  {
+    "user": "rahul",
+    "instruction": "reset_all"
+  }
+]
+

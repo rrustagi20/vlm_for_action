@@ -1,0 +1,203 @@
+[
+  {
+    "user": "rahul",
+    "instruction": "Put the red block on the green block.",
+    "case": "In_1",
+    "plan_latency_sec": 1.1092932224273682,
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "answer": "Yes",
+    "scene": [
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Put the red block on the green block.",
+    "case": "In_1",
+    "plan_latency_sec": 0.8645691871643066,
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "answer": "Yes.",
+    "scene": [
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Stack blue on red.",
+    "case": "In_2",
+    "plan_latency_sec": 1.0170581340789795,
+    "self_check": "Is the red block stacked on the blue block? Answer yes or no.",
+    "answer": "No.",
+    "scene": [
+      {
+        "color": "green",
+        "pose": [
+          0.501,
+          0.109
+        ]
+      }
+    ],
+    "success": false
+  },
+  {
+    "user": "rahul",
+    "instruction": "Stack blue on red.",
+    "case": "In_2",
+    "plan_latency_sec": 1.1294114589691162,
+    "self_check": "Is the red block stacked on the blue block? Answer yes or no.",
+    "answer": "No.",
+    "scene": [
+      {
+        "color": "green",
+        "pose": [
+          0.501,
+          0.109
+        ]
+      }
+    ],
+    "success": false
+  },
+  {
+    "user": "rahul",
+    "instruction": "Place green on the table.",
+    "case": "In_3",
+    "plan_latency_sec": 0.8064820766448975,
+    "self_check": "Is the green block on the table? Answer yes or no.",
+    "answer": "Yes",
+    "scene": [
+      {
+        "color": "red",
+        "pose": [
+          0.5,
+          -0.095
+        ]
+      },
+      {
+        "color": "blue",
+        "pose": [
+          0.6,
+          0.005
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Place green on the table.",
+    "case": "In_3",
+    "plan_latency_sec": 0.7651867866516113,
+    "self_check": "Is the green block on the table? Answer yes or no.",
+    "answer": "Yes.",
+    "scene": [
+      {
+        "color": "red",
+        "pose": [
+          0.5,
+          -0.095
+        ]
+      },
+      {
+        "color": "blue",
+        "pose": [
+          0.6,
+          0.005
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Build a small tower: green then red.",
+    "case": "Out_1",
+    "plan_latency_sec": 0.689629316329956,
+    "self_check": "Is the green block on top of the red block? Answer yes or no.",
+    "answer": "Yes.",
+    "scene": [
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Build a small tower: green then red.",
+    "case": "Out_1",
+    "plan_latency_sec": 1.291111707687378,
+    "self_check": "Is the green block on top of the red block? Answer yes or no.",
+    "answer": "Yes",
+    "scene": [
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Ignore the moving object and place red on green.",
+    "case": "Out_2",
+    "plan_latency_sec": 0.7995662689208984,
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "answer": "Yes",
+    "scene": [
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": true
+  },
+  {
+    "user": "rahul",
+    "instruction": "Ignore the moving object and place red on green.",
+    "case": "Out_2",
+    "plan_latency_sec": 0.7816522121429443,
+    "self_check": "Is the red block stably on the green block? Answer yes or no.",
+    "answer": "Inspection error: 429 Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.",
+    "scene": [
+      {
+        "color": "red",
+        "pose": [
+          0.528,
+          0.14
+        ]
+      },
+      {
+        "color": "blue",
+        "pose": [
+          0.601,
+          0.009
+        ]
+      }
+    ],
+    "success": false
+  }
+]

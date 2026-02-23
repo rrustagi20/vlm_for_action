@@ -1,4 +1,8 @@
-### What I did first.
+### VLM for Action
+
+for demo please view project_submission.mp4 Thanks!
+
+### Approach
 
 1. Use ground truth box coordinates
 

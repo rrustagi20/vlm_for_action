@@ -1,6 +1,10 @@
-### VLM for Action
+### VLM-Based Action Planning
 
-for demo please view project_submission.mp4 Thanks!
+An end-to-end robotics pipeline that translates natural-language instructions into precise pick-and-place actions using a VLM-based planner.
+
+![nxyz](https://github.com/user-attachments/assets/9a871d8e-08a8-4f42-99cf-aad7d14f440f)
+
+for demo (full video) please view project_submission.mp4 Thanks!
 
 ### Approach
 
